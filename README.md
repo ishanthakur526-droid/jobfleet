@@ -2,10 +2,10 @@
 
 # JobFleet
 
-**Your own daily job list, straight from company career sites. Free, open source, and set up in a few minutes.**
+**A fresh job list every weekday, straight from company career sites. Free, open source, and set up in a few minutes.**
 
 Tell it *where* you want to work, *how experienced* you are and *which kinds of jobs* you want.<br>
-Every day it reads thousands of openings on company career sites, keeps the ones that really fit, and shows them on one page.
+Every weekday it reads thousands of openings on company career sites, keeps the ones that really fit, and shows them on one page.
 
 [**Live demo**](https://ishanthakur526-droid.github.io/jobfleet/) ·
 [Start in 3 minutes](#start-in-3-minutes) ·
@@ -19,7 +19,7 @@ Every day it reads thousands of openings on company career sites, keeps the ones
 
 ## Why JobFleet
 
-Job boards show you everything at once: senior roles when you are starting out, jobs in the wrong country, the same posting five times, ads. JobFleet goes to the source, the career sites of the companies themselves, and applies your rules the same way every day:
+Job boards show you everything at once: senior roles when you are starting out, jobs in the wrong country, the same posting five times, ads. JobFleet goes to the source, the career sites of the companies themselves, and applies your rules the same way on every run:
 
 - **Right place.** Any country, optionally only certain cities, with or without remote jobs. It knows 34,000 cities, so "Indianapolis" is never India and "San Jose, CA" is California.
 - **Right level.** It reads what a posting actually asks for ("2-4 years", "minimum 5 years", "freshers welcome") and ignores company history ("over 45 years of excellence"). Titles above your level (Director, Principal, Head of...) are filtered out.
@@ -129,7 +129,7 @@ About 85 companies are included (`config/companies.json`); add your own in `my_c
 
 If you have the [Claude Code](https://claude.com/claude-code) CLI and a Claude subscription, JobFleet uses it (no API key, no extra cost) for:
 
-- **A second opinion on borderline jobs** (daily): Claude reads only the jobs the rules were unsure about and can promote or demote them. It runs with all tools disabled, and job text is treated as untrusted.
+- **A second opinion on borderline jobs** (every run): Claude reads only the jobs the rules were unsure about and can promote or demote them. It runs with all tools disabled, and job text is treated as untrusted.
 - **A company scout** (weekly): Claude searches the web for employers hiring for your profile. Every job board it suggests is opened and checked by the normal rules before it is added.
 - **Setup from a sentence:** `jobfleet setup --describe "..."`.
 
