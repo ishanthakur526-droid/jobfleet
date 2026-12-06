@@ -185,4 +185,4 @@ uv run python scripts/smoke_sources.py   # live: one company per source type
 
 ## License and credits
 
-[MIT](LICENSE) © Ishan Thakur. Place data from [GeoNames](https://www.geonames.org/) (CC BY 4.0). Job postings belong to the companies that publish them; JobFleet only links to them.
+[MIT](LICENSE) © Ishan Thakur. Place data from [GeoNames](https://www.geonames.org/) (CC BY 4.0); see [NOTICE](NOTICE). Job postings belong to the companies that publish them; JobFleet only links to them.
