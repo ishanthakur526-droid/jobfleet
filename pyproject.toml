@@ -9,7 +9,7 @@ description = "Your own daily job list from company career sites: any country, a
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Ishan Thakur" }]
 keywords = ["jobs", "job-search", "career", "workday", "greenhouse", "lever", "job-alerts"]
 dependencies = [

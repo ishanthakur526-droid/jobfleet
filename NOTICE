@@ -1,0 +1,14 @@
+JobFleet
+Copyright (c) 2026 Ishan Thakur
+
+JobFleet's own code is licensed under the MIT License (see LICENSE).
+
+Third-party data
+----------------
+
+Place data in src/jobfleet/data/gazetteer.json.gz is derived from GeoNames
+(https://www.geonames.org), licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+It was built from the GeoNames files cities15000, admin1CodesASCII and
+countryInfo by scripts/build_gazetteer.py, which selects, renames and
+reformats the records. GeoNames provides the data "as is", without warranty.
